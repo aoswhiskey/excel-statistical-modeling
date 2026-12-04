@@ -1,0 +1,7 @@
+{
+  "name": "excel-statistical-modeling",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "node scripts/build.mjs"},
+  "engines": {"node": ">=24"}
+}

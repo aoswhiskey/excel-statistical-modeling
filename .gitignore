@@ -1,0 +1,13 @@
+node_modules/
+.work/
+__pycache__/
+*.py[cod]
+*.inspect.ndjson
+
+# Local environment and temporary files
+.venv/
+.ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2 @@
+# Read-only verification. Workbook authoring uses the bundled JS runtime.
+openpyxl==3.1.5

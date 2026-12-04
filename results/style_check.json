@@ -1,0 +1,129 @@
+{
+  "workbook": "C:\\ITMO\\excel-statistical-modeling\\outputs\\uir1\\statistical_modeling.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 6,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 6,
+    "cells": 1983,
+    "ordinaryTableRows": 5,
+    "charts": 5,
+    "chartThemeDefault": 5,
+    "chartTypefaces": 20
+  },
+  "titleRanges": {
+    "Summary!B2:N2": {
+      "expectedColumns": 13,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Inputs!B2:N2": {
+      "expectedColumns": 13,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Model!B2:N2": {
+      "expectedColumns": 13,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Statistics!B2:N2": {
+      "expectedColumns": 13,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Diagnostics!B2:N2": {
+      "expectedColumns": 13,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Distribution!B2:N2": {
+      "expectedColumns": 13,
+      "missing": [],
+      "extendsTo": []
+    }
+  },
+  "gutters": {
+    "Summary": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Inputs": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Model": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Statistics": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Diagnostics": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Distribution": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    }
+  },
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {
+    "Summary": {
+      "bodySizePt": 10,
+      "checkedCells": 18
+    },
+    "Model": {
+      "bodySizePt": 10,
+      "checkedCells": 22
+    },
+    "Statistics": {
+      "bodySizePt": 10,
+      "checkedCells": 144
+    },
+    "Diagnostics": {
+      "bodySizePt": 10,
+      "checkedCells": 77
+    },
+    "Distribution": {
+      "bodySizePt": 10,
+      "checkedCells": 119
+    }
+  },
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}

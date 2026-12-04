@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "numeric_checks": 800,
+  "native_excel": {
+    "blank_q_detected": true,
+    "generated_mean_changed": 14.382511593027493,
+    "status": "passed",
+    "generated_mean_base": 13.855012969280732,
+    "source_perturbation_detected": true,
+    "q_changed": 0.3,
+    "engine": "Microsoft Excel",
+    "version": "16.0",
+    "zero_q_detected": true,
+    "q_original": 0.05,
+    "inputs_restored": true
+  },
+  "formula_errors": 0,
+  "external_links": 0,
+  "native_charts": 5,
+  "workbook_sha256": "07f3dc785d0a740b148116af696ccf4ed5305cb9390b03e835b8c5a8446fc400"
+}
