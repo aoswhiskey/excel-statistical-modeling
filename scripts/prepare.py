@@ -1,4 +1,4 @@
-"""Read the immutable source; calculate independent reference values."""
+"""Читает данные и отдельно считает проверочные значения."""
 from pathlib import Path
 import json,random,hashlib,statistics,math,sys
 import openpyxl

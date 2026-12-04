@@ -1,4 +1,4 @@
-"""Build a short report from the saved statistical snapshot."""
+"""Создаёт PDF по сохранённым статистическим расчётам."""
 import json
 from pathlib import Path
 from report_pdf import Report, plot, number, ACCENT, PALE
