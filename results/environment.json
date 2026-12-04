@@ -5,6 +5,6 @@
   "artifact_tool_bundled": "2.8.206",
   "excel_version": "16.0",
   "platform": "Windows",
-  "authoring_runtime": "Codex bundled runtime; artifact-tool is a private bundled dependency, not promised as a public npm install",
+  "authoring_runtime": "Node.js; @oai/artifact-tool is a private bundled dependency",
   "excel_file_runtime_dependency": "None beyond compatible spreadsheet application; formulas and native charts are embedded"
 }

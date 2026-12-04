@@ -4,7 +4,7 @@
 
 Учебный проект, в котором я работал с рядом из 300 чисел. Посчитал среднее, дисперсию, доверительные интервалы и корреляции, подобрал распределение и сравнил исходные значения с модельными.
 
-[Скачать Excel](outputs/uir1/statistical_modeling.xlsx) · [Посмотреть отчёт](reports/analysis.html)
+[Скачать Excel](outputs/uir1/statistical_modeling.xlsx) · [PDF-отчёт](reports/analysis.pdf) · [HTML-отчёт](reports/analysis.html)
 
 ## Что делал
 
@@ -39,5 +39,7 @@ python scripts/verify.py
 
 Проверка пересчёта на Windows с установленным Excel: `scripts/verify_excel.ps1`.
 Для сборки книги из исходников нужна библиотека `@oai/artifact-tool`, которой нет в публичном npm. Готовый XLSX работает без неё.
+
+Обновление PDF: [инструкция](docs/pdf-export.md).
 
 Стек: Excel, Python, NumPy, openpyxl, JavaScript.
