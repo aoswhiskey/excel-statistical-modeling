@@ -4,7 +4,7 @@
 
 Учебный проект, в котором я работал с рядом из 300 чисел. Посчитал среднее, дисперсию, доверительные интервалы и корреляции, подобрал распределение и сравнил исходные значения с модельными.
 
-[Скачать Excel](outputs/uir1/statistical_modeling.xlsx) · [PDF-отчёт](reports/analysis.pdf) · [HTML-отчёт](reports/analysis.html)
+[Скачать Excel](outputs/uir1/statistical_modeling.xlsx) · [PDF-отчёт](reports/analysis.pdf)
 
 ## Что делал
 
